@@ -1,0 +1,30 @@
+{
+  "name": "obsidian-prism-web",
+  "version": "1.1.0",
+  "description": "Unofficial web port of Obsidian Prism (by @RMvdesi) for antigravity.google.com — Chrome MV3 extension & Tampermonkey userscript.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "keywords": [
+    "antigravity",
+    "obsidian-prism",
+    "chrome-extension",
+    "userscript",
+    "theme",
+    "telemetry"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/package-zip.mjs",
+    "test": "node scripts/test.mjs",
+    "sync-upstream": "node scripts/sync-upstream.mjs"
+  },
+  "author": "HOnnTaka (Web port built upon Obsidian Prism by @RMvdesi)",
+  "homepage": "https://github.com/HOnnTaka/obsidian-prism-web#readme",
+  "bugs": {
+    "url": "https://github.com/HOnnTaka/obsidian-prism-web/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HOnnTaka/obsidian-prism-web.git"
+  }
+}

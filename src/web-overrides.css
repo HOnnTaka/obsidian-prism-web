@@ -1,0 +1,58 @@
+/* Obsidian Prism Web — 网页端专属覆盖样式（屏蔽桌面守护进程专属选项，保障 FOUC 与粘性布局） */
+html[data-ag-prism-web="1"][data-ag-cs-style] {
+  overflow-x: clip;
+}
+
+/* 隐藏网页端不可用的桌面守护进程专属子标签与分组 */
+html[data-ag-prism-web="1"] #ag-cs-settings-sec .ag-cs-subtab-btn[data-ag-cs-subtab="thought"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec .ag-cs-subtab-btn[data-ag-cs-subtab="beta"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec .ag-cs-settings-group[data-ag-cs-group="thought"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec .ag-cs-settings-group[data-ag-cs-group="beta"] {
+  display: none !important;
+}
+
+/* 隐藏网页端不支持的单独设置行与 Studio 首页选项（保留 telemetryModule 与 telemetryQuotaMode） */
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="effortSliderModule"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="effortMemory"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="periodicModelPicker"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="omniModule"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="linkTarget"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="sidebarStudio"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="projectPartitions"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="autoUpdate"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="updateChannel"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="thoughtTranslate"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="thoughtTrigger"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-row="thoughtView"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-testid="prism-wallpaper-slot"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-testid="prism-suggester-slot"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec button[data-ag-cs-key="homeLayout"][data-ag-cs-val='"studio"'] {
+  display: none !important;
+}
+
+/* 隐藏「关于」分组里依赖本地 Git / Daemon / 存储归档 / 卸载脚本的控件，保留导出导入与开源致谢 */
+html[data-ag-prism-web="1"] #ag-cs-settings-sec .ag-cs-about-repo-row:has(
+  [data-ag-cs-repo-status],
+  [data-ag-cs-repo-sync],
+  [data-ag-cs-update-check],
+  [data-ag-cs-update-apply],
+  [data-ag-cs-storage-status],
+  [data-ag-cs-storage-archive],
+  [data-ag-cs-auto-archive-exit],
+  [data-ag-cs-uninstall]
+),
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-update-row="1"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-update-note="1"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec .ag-cs-about-box > div:has([data-ag-cs-row="autoUpdate"]),
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-storage-wb="1"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-gomemlimit-box="1"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-uninstall-box="1"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-archive-restart-box="1"],
+html[data-ag-prism-web="1"] #ag-cs-settings-sec [data-ag-cs-storage-restore-box="1"] {
+  display: none !important;
+}
+
+/* 网页版右上角账号头像与头部徽标美化补齐 */
+html[data-ag-prism-web="1"] .agy-home {
+  position: relative;
+}

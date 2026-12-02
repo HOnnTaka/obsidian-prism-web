@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Obsidian Prism Web</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="prism-pop">
+    <header class="pop-header">
+      <div class="pop-brand">
+        <img class="pop-logo" src="../icons/icon-48.png" width="24" height="24" alt="Obsidian Prism" />
+        <div class="pop-title-col">
+          <h1 class="pop-title">Obsidian Prism · 黑曜棱镜</h1>
+          <p class="pop-subtitle" id="statusLine">正在检测当前标签页…</p>
+        </div>
+      </div>
+      <button type="button" id="masterToggleBtn" class="master-switch" role="switch" aria-checked="true" title="开启 / 暂停网页端美化">
+        <span class="switch-track"><span class="switch-thumb"></span></span>
+      </button>
+    </header>
+
+    <section id="controlsBody" class="pop-body">
+      <div class="card-group">
+        <div class="group-label">主题色调</div>
+        <div class="seg-row" data-key="palette">
+          <button type="button" class="seg-btn" data-key="palette" data-val="obsidian">Obsidian 深空</button>
+          <button type="button" class="seg-btn" data-key="palette" data-val="warm">暖炭黑</button>
+          <button type="button" class="seg-btn" data-key="palette" data-val="host">原生</button>
+        </div>
+        <div class="sub-row">
+          <span class="sub-label">浅色模式预设</span>
+          <div class="seg-row compact" data-key="lightPreset">
+            <button type="button" class="seg-btn" data-key="lightPreset" data-val="alabaster">暖白西普</button>
+            <button type="button" class="seg-btn" data-key="lightPreset" data-val="crystal">晶白</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-group">
+        <div class="group-label">像素桌宠</div>
+        <div class="seg-row" data-key="mascot">
+          <button type="button" class="seg-btn" data-key="mascot" data-val="quad">四宠 Quad</button>
+          <button type="button" class="seg-btn" data-key="mascot" data-val="crab">双宠</button>
+          <button type="button" class="seg-btn" data-key="mascot" data-val="off">关闭</button>
+        </div>
+      </div>
+
+      <div class="card-group toggle-list">
+        <label class="toggle-row">
+          <span class="toggle-text">首页字符涟漪与底部辉光</span>
+          <input type="checkbox" id="toggleRippleGlow" />
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-text">网页界面自动中文化</span>
+          <input type="checkbox" id="toggleHostI18n" />
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-text">工作台右键 /btw 菜单</span>
+          <input type="checkbox" id="toggleContextMenu" />
+        </label>
+        <label class="toggle-row">
+          <span class="toggle-text">512K 实时上下文水瓶与配额（默认关闭）</span>
+          <input type="checkbox" id="toggleTelemetry" />
+        </label>
+      </div>
+
+      <div class="action-bar">
+        <button type="button" id="openSettingsBtn" class="btn-primary">打开网页端完整设置</button>
+        <button type="button" id="resetBtn" class="btn-secondary">恢复默认</button>
+      </div>
+    </section>
+
+    <section id="nonTargetHint" class="non-target-card" hidden>
+      <p class="hint-text">当前标签页不是 <code>antigravity.google.com</code>，但您的偏好已同步保存。</p>
+      <button type="button" id="openSiteBtn" class="btn-primary">前往 Antigravity 网页端</button>
+    </section>
+
+    <footer class="pop-footer">
+      <span>Based on Obsidian Prism by @RMvdesi · GPL-3.0</span>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

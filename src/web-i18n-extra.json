@@ -1,0 +1,63 @@
+{
+  "exact": {
+    "Remote Conversations": "远程会话",
+    "Download Desktop App": "下载桌面端应用",
+    "Skip to main content": "跳至主要内容",
+    "Send feedback": "发送反馈",
+    "Display Options": "显示选项",
+    "Create New Project": "新建项目",
+    "Toggle Sidebar": "切换侧边栏",
+    "Add context": "添加上下文",
+    "Send message": "发送消息",
+    "Open": "打开",
+    "No Project": "未选择项目",
+    "All Conversations": "全部会话",
+    "Inbox": "收件箱",
+    "Archive": "归档",
+    "Archived": "已归档",
+    "Typeahead menu": "联想菜单",
+    "Notifications": "通知",
+    "Announcements and tips": "公告与提示",
+    "Default Light": "默认浅色",
+    "Default Dark": "默认深色",
+    "Software Engineering": "软件工程",
+    "Knowledge Work": "知识工作",
+    "Interface Layout": "界面布局",
+    "Global Permissions": "全局权限",
+    "Permission preset": "权限预设",
+    "Tool permissions": "工具权限",
+    "Network access rules": "网络访问规则",
+    "Queued messages": "队列消息",
+    "Conversation steps": "对话步骤",
+    "Verbose": "详细",
+    "Strong": "强对比",
+    "Font size": "字号",
+    "Code Preview": "代码预览"
+  },
+  "patterns": [
+    {
+      "regex": "^Google Account: (.+)$",
+      "replacement": "Google 账号：$1"
+    },
+    {
+      "regex": "^Select project, current: (.+)$",
+      "replacement": "选择项目，当前：$1"
+    },
+    {
+      "regex": "^Select model, current: (.+)$",
+      "replacement": "选择模型，当前：$1"
+    },
+    {
+      "regex": "^Agent permissions preset selector, current: (.+)$",
+      "replacement": "代理权限预设，当前：$1"
+    },
+    {
+      "regex": "^Permission preset (.+)$",
+      "replacement": "权限预设 $1"
+    },
+    {
+      "regex": "^Font size (.+)$",
+      "replacement": "字号 $1"
+    }
+  ]
+}

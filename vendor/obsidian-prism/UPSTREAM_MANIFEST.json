@@ -1,0 +1,218 @@
+{
+  "upstreamRepo": "https://github.com/RMvdesi/obsidian-prism",
+  "license": "GPL-3.0-only",
+  "upstreamVersion": "1.0.9-beta.2",
+  "syncedAt": "2026-12-02T06:47:12.647Z",
+  "files": [
+    {
+      "path": "style.css",
+      "bytes": 203267,
+      "sha256": "fc0d0bb46eb6738f977c4bd389444c09c85c8ee2d8274c398cc44a9d2244820d"
+    },
+    {
+      "path": "src/compiler/css-flatten.cjs",
+      "bytes": 24963,
+      "sha256": "19c020ac49cf4bb0b246e339b40fb0404c8a1afefc31d6692213fff44e7d1ba2"
+    },
+    {
+      "path": "src/compiler/css-pack.cjs",
+      "bytes": 30764,
+      "sha256": "8439574e4736028d9fd49b3bad7c7adb42d87c0b2fd878ddd997fd046373316b"
+    },
+    {
+      "path": "src/runtime/dom-bus.js",
+      "bytes": 30245,
+      "sha256": "0255fe810bdd6e78130949a9b717c4da865577465f3f7a79834f90379ca05e61"
+    },
+    {
+      "path": "src/runtime/reduced-motion-guard.js",
+      "bytes": 5569,
+      "sha256": "3eac5a052c5b9e4c4d1c5f26413eabcf5afd626e88d644e64e8e79b643dc7838"
+    },
+    {
+      "path": "src/runtime/font-customizer.js",
+      "bytes": 10805,
+      "sha256": "a00e633686c364c1d60bc0635744b08a6bc2bd482c96e609c847a106b0c87d50"
+    },
+    {
+      "path": "src/runtime/titlebar-overlay.js",
+      "bytes": 8003,
+      "sha256": "bd61225074f50ae3561c55dd5965b7abce20917616a50c517513f4deccbf7d40"
+    },
+    {
+      "path": "src/runtime/ripple-worker.js",
+      "bytes": 27885,
+      "sha256": "7a015b952a67af5eaa3896641b10f36ab947428688dece52171f57ab36199c39"
+    },
+    {
+      "path": "i18n-core.js",
+      "bytes": 4713,
+      "sha256": "5a29b88b47f8599a32360b7efe7bde1588802ea5472d6e7daaf76f7d794fa68b"
+    },
+    {
+      "path": "animated-icons.js",
+      "bytes": 16441,
+      "sha256": "362881c159f5f2bd548107d145e9f159d8052ae08820fa570922309c31890d1a"
+    },
+    {
+      "path": "motion-engine.js",
+      "bytes": 18958,
+      "sha256": "0ae75ab3d6132db64f21ea680a29b318a25c1bb38f2095bf11689c4970f08832"
+    },
+    {
+      "path": "ripple-core.js",
+      "bytes": 107358,
+      "sha256": "0b1674eadf60343112b7896464d33e6962ac2ab17fdf628b063d66e2bed973b2"
+    },
+    {
+      "path": "conv-aura.js",
+      "bytes": 45086,
+      "sha256": "4270cf02f203e65486a1aef673762a55cc4a5ff2d516c156ef9b57d28bde01d0"
+    },
+    {
+      "path": "smooth-caret.js",
+      "bytes": 17647,
+      "sha256": "37b74dff22d794421203c2324d151f1e2ac38d8a5ce9028addd1fdaf8bdaad84"
+    },
+    {
+      "path": "home-ripple-host.js",
+      "bytes": 32827,
+      "sha256": "f7b840ad5242ba58bd6504f3adaa17573d1f084599b780e7f560bae9a784feab"
+    },
+    {
+      "path": "model-glyph-crystal.js",
+      "bytes": 31924,
+      "sha256": "a2336e3ebe1d99477fe6fcb33dfac7cd3cbe85ae1d5401cdb18875656f6c06de"
+    },
+    {
+      "path": "stream-choreography.js",
+      "bytes": 66297,
+      "sha256": "d0afc343c3256dfd2a65624b528053ddca6d51b80a9fc2574a29e5053917e006"
+    },
+    {
+      "path": "prism-rim-canvas.js",
+      "bytes": 37479,
+      "sha256": "1671e19984239ed0c46009f0382b8f1d15de949ae391e900aa9120d8af5b2f67"
+    },
+    {
+      "path": "ui-runtime.js",
+      "bytes": 151344,
+      "sha256": "3395f010435228a39e6cc0e28f6114370f8eb22ac4974db4be1b8818ba46a965"
+    },
+    {
+      "path": "src/runtime/i18n-tr-locale.js",
+      "bytes": 21800,
+      "sha256": "78a6f4d63d200b3679aae4147268903670be792f7dbdc6b2265e6bd66da5ea2e"
+    },
+    {
+      "path": "i18n-locales.js",
+      "bytes": 125656,
+      "sha256": "83e9ec75fbb6cd46b0edf91b5594b26c2b44dd6880db26e2b03b01fbaa031fb0"
+    },
+    {
+      "path": "assets/brand-mark-svg.js",
+      "bytes": 3976,
+      "sha256": "005f59ea4f58dbc6e6844fdb91663b3c264069cad03dd5920290a123ab798940"
+    },
+    {
+      "path": "vendor/clawd-mascot/tavern-atlas-data.js",
+      "bytes": 236452,
+      "sha256": "a47d68f511b70d663405d0b1ba6bc6d448e9c30c212279337579e45d188c6fba"
+    },
+    {
+      "path": "vendor/clawd-mascot/octopath-stage-webgl.js",
+      "bytes": 83926,
+      "sha256": "b24d357497a3eed9ba3804df7896eb2ee253ee7665bfc5ed5494c37ed562d100"
+    },
+    {
+      "path": "src/runtime/i18n-ext-beta4.js",
+      "bytes": 23781,
+      "sha256": "162edfdbe9dcd7234eb62641bc2eeb4af014cc1491630b502b8b858367d29cb4"
+    },
+    {
+      "path": "settings-panel.js",
+      "bytes": 186237,
+      "sha256": "086e0cc7ba182f6028c0d7aee92e77ef21be18c78f890edc9bdc0280629cc823"
+    },
+    {
+      "path": "src/runtime/settings-ext-beta4.js",
+      "bytes": 33633,
+      "sha256": "1c78e67b489a07f28b70682b4339584ffedaca575b8746bdaaeb059d8a2092e4"
+    },
+    {
+      "path": "src/runtime/mascot-hop-transition.js",
+      "bytes": 40768,
+      "sha256": "e1aa6a65089724b1951dda7f8fe5810100b460ee7a896ea2e9806a936cee918e"
+    },
+    {
+      "path": "dual-mascot-rig.js",
+      "bytes": 227883,
+      "sha256": "9bddc7a044c07881080760eed4eb7b26ae76690079513207d0e232c25f86aa01"
+    },
+    {
+      "path": "host-workbench-enhancer.js",
+      "bytes": 84440,
+      "sha256": "ecf5e97a63b91a8cc0e84d197a966b63c31e5fab7044cbe7dfbbe69dee77670e"
+    },
+    {
+      "path": "context-menu-btw.js",
+      "bytes": 28477,
+      "sha256": "6fbef8b8a6b939874e1e6c395affb1cb93c9d44638fde42108d77b218df7f247"
+    },
+    {
+      "path": "vendor/host-i18n/reverse-patterns.js",
+      "bytes": 35130,
+      "sha256": "feb7d1e9478a3ce6a57bf56dc37cdec4a4d3392443a19e2a675adf3493452ec9"
+    },
+    {
+      "path": "vendor/host-i18n/host-i18n-runtime.js",
+      "bytes": 141612,
+      "sha256": "6c27eff61978dd362846650c8b88a5ada96baac7b1b9878ff56681fe6038edf7"
+    },
+    {
+      "path": "vendor/host-i18n/zh-CN.json",
+      "bytes": 461042,
+      "sha256": "45b0680b06643ee32087710ea6490e9b4c96ca940624e897d3cba94b72dc271f"
+    },
+    {
+      "path": "vendor/pulse-dashboard/capsule-skin.js",
+      "bytes": 4034,
+      "sha256": "a66c9d8d377f257b63bd4f740cae6d2b2a6e2ed3293d47c622dabbc8c2c6e022"
+    },
+    {
+      "path": "vial-core.js",
+      "bytes": 74664,
+      "sha256": "ffa11cb4d618d3b91c3617325c0d3fb5108d393adf604bb91027b4ff6ef3bbdb"
+    },
+    {
+      "path": "pulse-vial-bridge.js",
+      "bytes": 30983,
+      "sha256": "b43827f50a2c77784eeb62c84181d6c6354d68e2763c142ff2d7191fd68b0142"
+    },
+    {
+      "path": "vendor/pulse-dashboard/inline-fallback.js",
+      "bytes": 58117,
+      "sha256": "2c6b7d1849df9bda59fa9abf0daa7f03c78163af152993d8f82dc1fc92349938"
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/context.mjs",
+      "bytes": 6279,
+      "sha256": "b52ee68a97f8bb4276f613f4e4edd6a2144ace164fda44ebea8cd3a5a2a59c95"
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/rate-quality.mjs",
+      "bytes": 2354,
+      "sha256": "f2ca11ae6a54a1ce327ba1f0f54ad08da714fab8aa115b0518b1d45d3150c50b"
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/metrics.mjs",
+      "bytes": 34862,
+      "sha256": "76e7acfa991ef19fc9a8abeeb902024bc8eedc96e5867b9dafd0f479fdee325a"
+    },
+    {
+      "path": "vendor/pulse-dashboard/sidecars/panel/delegation.mjs",
+      "bytes": 1518,
+      "sha256": "f72f4515b243f4113f3021c732013763ab04349e394cca185e52a1597c468df4"
+    }
+  ]
+}
